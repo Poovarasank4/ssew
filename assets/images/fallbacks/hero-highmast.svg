@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="960" viewBox="0 0 1200 960">
+  <rect width="1200" height="960" fill="#10243D"/>
+  <g fill="#E7EEF6">
+    <rect x="90" y="70" width="3" height="3"/>
+    <rect x="180" y="130" width="2" height="2"/>
+    <rect x="260" y="54" width="2" height="2"/>
+    <rect x="1040" y="90" width="3" height="3"/>
+    <rect x="960" y="160" width="2" height="2"/>
+    <rect x="820" y="48" width="2" height="2"/>
+    <rect x="700" y="110" width="2" height="2"/>
+  </g>
+  <rect y="560" width="1200" height="80" fill="#16365F"/>
+  <rect y="640" width="1200" height="320" fill="#0C1B2E"/>
+  <polygon points="455,640 745,640 1080,960 120,960" fill="#1B3556"/>
+  <polygon points="592,640 608,640 618,960 582,960" fill="#F5B900"/>
+  <g opacity="0.7">
+    <rect x="168" y="430" width="7" height="220" fill="#C5D2E0"/>
+    <rect x="132" y="434" width="78" height="4" fill="#C5D2E0"/>
+    <circle cx="142" cy="432" r="6" fill="#F5B900"/>
+    <circle cx="171" cy="432" r="6" fill="#F5B900"/>
+    <circle cx="200" cy="432" r="6" fill="#F5B900"/>
+  </g>
+  <g opacity="0.5">
+    <rect x="1012" y="470" width="6" height="180" fill="#C5D2E0"/>
+    <rect x="984" y="474" width="62" height="4" fill="#C5D2E0"/>
+    <circle cx="992" cy="472" r="5" fill="#F5B900"/>
+    <circle cx="1015" cy="472" r="5" fill="#F5B900"/>
+    <circle cx="1038" cy="472" r="5" fill="#F5B900"/>
+  </g>
+  <rect x="248" y="520" width="6" height="130" fill="#D7E0EA"/>
+  <circle cx="251" cy="516" r="7" fill="#F5B900"/>
+  <rect x="930" y="540" width="6" height="110" fill="#D7E0EA"/>
+  <circle cx="933" cy="536" r="7" fill="#F5B900"/>
+  <rect x="470" y="628" width="260" height="16" fill="#8AA0B8"/>
+  <rect x="500" y="644" width="200" height="18" fill="#5C738C"/>
+  <rect x="592" y="168" width="16" height="476" fill="#E7EEF6"/>
+  <path d="M594 230 H606 M594 280 H606 M594 330 H606 M594 380 H606 M594 430 H606 M594 480 H606 M594 530 H606" stroke="#9FB0C2" stroke-width="2"/>
+  <path d="M592 250 L608 290 L592 330 L608 370 L592 410 L608 450 L592 490 L608 530" fill="none" stroke="#9FB0C2" stroke-width="2"/>
+  <rect x="220" y="186" width="760" height="8" fill="#E7EEF6"/>
+  <path d="M600 194 L280 280" stroke="#C5D2E0" stroke-width="3"/>
+  <path d="M600 194 L920 280" stroke="#C5D2E0" stroke-width="3"/>
+  <g fill="#F5B900" opacity="0.18">
+    <circle cx="280" cy="182" r="36"/>
+    <circle cx="440" cy="182" r="36"/>
+    <circle cx="600" cy="182" r="42"/>
+    <circle cx="760" cy="182" r="36"/>
+    <circle cx="920" cy="182" r="36"/>
+  </g>
+  <g fill="#F5B900">
+    <circle cx="280" cy="182" r="13"/>
+    <circle cx="440" cy="182" r="13"/>
+    <circle cx="600" cy="182" r="15"/>
+    <circle cx="760" cy="182" r="13"/>
+    <circle cx="920" cy="182" r="13"/>
+  </g>
+</svg>

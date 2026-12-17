@@ -1,0 +1,51 @@
+[build]
+  publish = "."
+
+# Pretty paths. The HTML files stay in /pages so the site also opens from a local folder.
+[[redirects]]
+  from = "/about"
+  to = "/pages/about.html"
+  status = 200
+
+[[redirects]]
+  from = "/about/"
+  to = "/pages/about.html"
+  status = 200
+
+[[redirects]]
+  from = "/services"
+  to = "/pages/services.html"
+  status = 200
+
+[[redirects]]
+  from = "/services/"
+  to = "/pages/services.html"
+  status = 200
+
+[[redirects]]
+  from = "/projects"
+  to = "/pages/projects.html"
+  status = 200
+
+[[redirects]]
+  from = "/projects/"
+  to = "/pages/projects.html"
+  status = 200
+
+[[redirects]]
+  from = "/contact"
+  to = "/pages/contact.html"
+  status = 200
+
+[[redirects]]
+  from = "/contact/"
+  to = "/pages/contact.html"
+  status = 200
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "SAMEORIGIN"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"

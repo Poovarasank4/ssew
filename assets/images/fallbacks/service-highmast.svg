@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#10243D"/>
+  <rect y="300" width="800" height="40" fill="#16365F"/>
+  <rect y="340" width="800" height="160" fill="#0C1B2E"/>
+  <polygon points="300,340 500,340 680,500 120,500" fill="#1B3556"/>
+  <polygon points="394,340 406,340 412,500 388,500" fill="#F5B900"/>
+  <rect x="310" y="332" width="180" height="12" fill="#8AA0B8"/>
+  <rect x="330" y="344" width="140" height="14" fill="#5C738C"/>
+  <rect x="394" y="78" width="12" height="266" fill="#E7EEF6"/>
+  <path d="M396 130 L404 160 L396 190 L404 220 L396 250 L404 280" fill="none" stroke="#9FB0C2" stroke-width="2"/>
+  <rect x="150" y="92" width="500" height="6" fill="#E7EEF6"/>
+  <path d="M400 98 L190 160" stroke="#C5D2E0" stroke-width="3"/>
+  <path d="M400 98 L610 160" stroke="#C5D2E0" stroke-width="3"/>
+  <g fill="#F5B900" opacity="0.18">
+    <circle cx="190" cy="88" r="26"/>
+    <circle cx="295" cy="88" r="26"/>
+    <circle cx="400" cy="88" r="30"/>
+    <circle cx="505" cy="88" r="26"/>
+    <circle cx="610" cy="88" r="26"/>
+  </g>
+  <g fill="#F5B900">
+    <circle cx="190" cy="88" r="10"/>
+    <circle cx="295" cy="88" r="10"/>
+    <circle cx="400" cy="88" r="12"/>
+    <circle cx="505" cy="88" r="10"/>
+    <circle cx="610" cy="88" r="10"/>
+  </g>
+</svg>
