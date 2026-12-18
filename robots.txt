@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# Replace example.com with the live domain before submitting this file to Google Search Console.
-Sitemap: https://example.com/sitemap.xml
+Sitemap: https://ssew.netlify.app/sitemap.xml

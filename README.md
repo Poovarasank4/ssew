@@ -79,14 +79,14 @@ Bracketed text such as `[Project name]` is a placeholder. Replace it with the co
 
 Edit `js/site-data.js`.
 
-- `company.phone` — shown in the footer and on the contact panels. A real number becomes a telephone link.
+- `company.phone` — one number, or a list of numbers. Each real number becomes its own telephone link.
 - `company.email` — becomes an email link when it contains `@`.
 - `company.address` — office address.
 - `company.serviceArea` — currently “Tamil Nadu and other states”.
 - `company.licence` — leave this as an empty string unless a licence or registration number should be published. It is hidden until a value is set.
 - `stats` — the four figures under the hero. The same starting values are also written in `index.html` for visitors without JavaScript. Change both if you update a figure.
 
-Keep `[PLACEHOLDER]` or an empty licence until the company confirms the detail. Do not invent phone numbers, addresses, registration numbers or statistics.
+The published phone numbers, email and office address are already set. Leave `company.licence` empty until a registration number should be published. Do not invent registration numbers or project names.
 
 ## 6. Deploy with GitHub and Netlify
 
@@ -106,18 +106,13 @@ The site is ready to deploy as a static folder. There is no build command.
 
 The navigation uses the real files (`pages/about.html` and so on), so the site also works locally. Both addresses work on Netlify.
 
-After the live domain is known, replace `https://example.com` in:
+The live site is `https://ssew.netlify.app`. That address is already set in `robots.txt`, `sitemap.xml`, the canonical and Open Graph tags, and `siteUrl` in `js/site-data.js`.
 
-- `robots.txt`
-- `sitemap.xml`
-- the canonical and Open Graph tags in each HTML page
-- `siteUrl` and the structured-data `url` in `index.html`
-
-In Google Search Console, add the live domain and submit `sitemap.xml`. This prepares the site for indexing. It does not guarantee a ranking.
+In Google Search Console, submit `sitemap.xml`. This prepares the site for indexing. It does not guarantee a ranking.
 
 ## 7. Configure the enquiry form
 
-The homepage and the Contact page each contain a form named `project-enquiry`. Both are marked for Netlify Forms (`data-netlify="true"`) and include a honeypot field named `bot-field`.
+The Contact page contains the form named `project-enquiry`. It is marked for Netlify Forms (`data-netlify="true"`) and includes a honeypot field named `bot-field`. Homepage quote buttons open this form.
 
 The form checks the fields in the browser:
 
@@ -136,7 +131,7 @@ After the Netlify deploy:
 4. Confirm the test submission arrived.
 5. If spam becomes a problem, turn on Netlify’s form spam filter. The honeypot is already in the markup.
 
-Keep the field names the same on both forms (`name`, `phone`, `email`, `work-type`, `project-location`, `details`). Netlify treats them as one form.
+Keep the field names as they are (`name`, `phone`, `email`, `work-type`, `project-location`, `details`).
 
 Service pages link to the contact form with `?service=high-mast-lighting` (and the other service ids). That pre-selects **Type of work**.
 

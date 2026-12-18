@@ -16,15 +16,31 @@
     return value.indexOf("[") !== -1 || value.indexOf("PLACEHOLDER") !== -1;
   }
 
+  function phoneHref(value) {
+    var digits = String(value).replace(/\D/g, "");
+    if (digits.length === 10) return "tel:+91" + digits;
+    return "tel:" + digits;
+  }
+
   function fillContact(key, value, kind) {
-    if (!value) return;
+    if (!value || (Array.isArray(value) && !value.length)) return;
     document.querySelectorAll("[data-contact='" + key + "']").forEach(function (node) {
       node.replaceChildren();
-      if (kind === "tel" && !isPlaceholder(value)) {
-        var tel = document.createElement("a");
-        tel.href = "tel:" + value.replace(/[^\d+]/g, "");
-        tel.textContent = value;
-        node.appendChild(tel);
+      if (kind === "tel") {
+        var numbers = Array.isArray(value) ? value : [value];
+        numbers.forEach(function (raw) {
+          var text = String(raw).trim();
+          if (!text) return;
+          if (node.childNodes.length) node.appendChild(document.createTextNode(", "));
+          if (isPlaceholder(text)) {
+            node.appendChild(document.createTextNode(text));
+            return;
+          }
+          var tel = document.createElement("a");
+          tel.href = phoneHref(text);
+          tel.textContent = text;
+          node.appendChild(tel);
+        });
         return;
       }
       if (kind === "mailto" && !isPlaceholder(value) && value.indexOf("@") !== -1) {

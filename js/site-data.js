@@ -18,25 +18,24 @@
  *   assets/images/services/after-sales-service.jpg
  *   assets/images/projects/project-01.jpg … project-06.jpg
  *
- * Leave phone, email, address and licence as empty strings or the
- * [PLACEHOLDER] text until the company confirms them. Do not invent figures.
+ * Licence stays empty until the company confirms a registration number.
  */
 window.SITE = {
-  siteUrl: "https://example.com",
+  siteUrl: "https://ssew.netlify.app",
 
   company: {
     name: "Shri Sudharsana Engineering Works",
-    phone: "[PLACEHOLDER]",
-    email: "[PLACEHOLDER]",
-    address: "[PLACEHOLDER]",
+    phone: ["9894397850", "7010017375"],
+    email: "ssewslim@gmail.com",
+    address: "3/146 Nadesan Colony, Mettupatti, Salem, Tamil Nadu 636111",
     serviceArea: "Tamil Nadu and other states",
     licence: ""
   },
 
   stats: [
-    { value: "[XX]+", label: "Projects completed" },
-    { value: "[XX] years", label: "Years of experience" },
-    { value: "[XX]+", label: "Districts and states served" },
+    { value: "100+", label: "Projects completed" },
+    { value: "15+", label: "Years of experience" },
+    { value: "Almost every district", label: "Districts served" },
     { value: "Government + Private", label: "Contracts" }
   ],
 

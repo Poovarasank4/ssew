@@ -652,6 +652,10 @@ button:disabled {
   letter-spacing: 0.03em;
 }
 
+.media--hero.is-fallback::after {
+  content: none;
+}
+
 .filters {
   display: flex;
   flex-wrap: wrap;
